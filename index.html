@@ -1,0 +1,1817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Hill-View-Residency</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    (function(){ if(typeof emailjs!=='undefined') emailjs.init("DHxf24epIGygPcQ5c"); })();
+  </script>
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="nav">
+
+      <!-- Logo Left -->
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div>
+
+      <div class="menu-toggle">☰</div>
+      <!-- Center Menu -->
+      <ul class="menu">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT US</a></li>
+        <li><a href="#amenities">AMENITIES</a></li>
+        <li><a href="#specifications">SPECIFICATIONS</a></li>
+        <li><a href="#plans">PLANS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+
+      <!-- Button Right -->
+      <div class="header-btns">
+        <a href="#" class="btn-outline" id="openPopup-1" onclick="openForm(); return false;">Enquire Now</a>
+      </div>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- 
+  <section class="hero" id="home">
+
+   
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <h1><b>HILLVIEW RESIDENCY</b></h1>
+      <p>LUXURIOUS LIVING AT KOTHRUD</p>
+      <p class="hero-description">Bringing a lifestyle change is an important decision, and Hillview Residency offers
+        the perfect blend of comfort, convenience, and peaceful living for you and your loved ones.</p>
+    </div>
+
+    <div class="form-card">
+
+      <h4>Welcome to your</h4>
+      <h2>New Living!</h2>
+
+      <form id="heroForm">
+
+        <label>Full Name*</label>
+        <input type="text" name="name" required minlength="3" pattern="[A-Za-z\s]+" title="Please enter a valid name">
+
+        <label>Mobile Number*</label>
+        <input type="tel" name="phone" required pattern="[0-9]{10}" maxlength="10" minlength="10" inputmode="numeric"
+          oninput="this.value=this.value.replace(/[^0-9]/g,'')" title="Please enter a valid 10 digit mobile number">
+
+        <label>Email*</label>
+        <input type="email" name="email" required title="Please enter a valid email address">
+
+        <label>Unit Range*</label>
+        <select name="unit" required class="hero-select">
+          <option value="" disabled selected>Select Unit</option>
+          <option value="2bhk">2 BHK</option>
+          <option value="3bhk">3 BHK</option>
+        </select>
+
+        <div class="hero-checkbox">
+          <input type="checkbox" id="hero-consent" required>
+          <label for="hero-consent">I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a></label>
+        </div>
+
+        <button type="submit">Submit</button>
+
+        
+
+      </form>
+
+    </div>
+
+  </section> -->
+
+  <section class="hero-section" id="home">
+
+    <div class="hero-container-1">
+
+      <!-- Left Image -->
+      <div class="hero-image">
+        <img id="slider" src="images/banner.png" alt="Apartment">
+      </div>
+
+      <!-- Right Content -->
+      <div class="hero-content-1">
+
+        <img src="images/logo.png" class="logo" alt="logo">
+
+        <h3>LUXURIOUS LIVING</h3>
+
+        <p class="location">AT</p>
+
+        <h2>KOTHRUD</h2>
+
+        <p class="bhk">2 & 3 BHK Luxury Apartments</p>
+
+        <img src="images/qr.png" class="qr" alt="QR Code">
+
+        <p class="rera-1">MahaRERA No. P52100049545</p>
+
+        <a href="#" class="btn" onclick="openForm(); return false;">Enquire Now</a>
+
+        <p class="phone">Tel: +91 7353530336</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <div class="right-buttons">
+    <a href="#" class="scroll-top">↑</a>
+    <a href="#" class="interest-btn" id="openPopup">
+      I am Interested
+      <span class="arrow">↑</span>
+    </a>
+    <!-- <a href="#" class="interest-btn" id="openVisitPopup">
+      Book a Visit
+      <span class="arrow">↑</span>
+    </a> -->
+  </div>
+
+  <!-- Popup Background -->
+  <div id="popup-bg" class="popup-bg">
+
+    <!-- Popup Box -->
+    <div class="popup-box">
+
+      <button class="close-btn" id="closePopup">✕</button>
+      <h2>I am Interested</h2>
+      <p>Tell us about your interest in Hillview Residency</p>
+      <form class="popup-form" id="popup-form-enquiry">
+        <div class="row">
+          <div class="field">
+            <label>Full Name *</label>
+            <input type="text" id="name" name="name" required pattern="[A-Za-z\s]+"
+              title="Please enter a valid name (letters only)" placeholder="Enter your full name">
+          </div>
+
+          <div class="field">
+            <label>Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" minlength="10" maxlength="10"
+              inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+              placeholder="10-digit mobile number" title="Mobile number must be exactly 10 digits">
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label>Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="Enter your email address">
+            </div>
+
+            <div class="field">
+              <label>Unit Interested *</label>
+              <select name="unit" required>
+                <option value="" disabled selected>Select Unit</option>
+                <option value="2bhk">2 BHK</option>
+                <option value="3bhk">3 BHK</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label>Message (Optional)</label>
+          <textarea name="message" id="message" placeholder="Tell us about your requirements..."></textarea>
+        </div>
+        <div class="checkbox">
+          <input type="checkbox" id="consent-enquiry" required>
+          <label for="consent-enquiry">I agree to the <a href="privacy-policy.html" target="_blank">Privacy
+              Policy</a></label>
+        </div>
+        <button type="submit" class="submit-btn">Submit Enquiry</button>
+        <button type="button" class="cancel-btn" id="closePopup2">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Book a Visit Popup -->
+  <div id="visit-popup-bg" class="popup-bg">
+    <div class="popup-box">
+      <button class="close-btn" id="closeVisitPopup">✕</button>
+      <h2>Book a Visit</h2>
+      <p>Schedule your visit to Hillview Residency</p>
+      <form class="popup-form" id="visit-form">
+        <div class="row">
+          <div class="field">
+            <label>Full Name *</label>
+            <input type="text" id="visit-name" name="name" required pattern="[A-Za-z\s]+"
+            title="Please enter a valid name (letters only)" placeholder="Enter your full name">
+          </div>
+          <div class="field">
+            <label>Phone Number *</label>
+            <input type="tel" id="visit-phone" name="phone" required pattern="[0-9]{10}" minlength="10" maxlength="10"
+            inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+            placeholder="10-digit mobile number" title="Mobile number must be exactly 10 digits">
+          </div>
+        </div>
+        <div class="row">
+          <div class="field">
+            <label>Unit Selection *</label>
+            <select name="unit" id="visit-unit" required>
+              <option value="" disabled selected>Select Unit</option>
+              <option value="2bhk">2 BHK</option>
+              <option value="3bhk">3 BHK</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Email Address (Optional)</label>
+          <input type="text" id="visit-email" placeholder="Enter your email address (optional)">
+        </div>
+        <div class="field">
+          <label>Message (Optional)</label>
+          <textarea id="visit-message" placeholder="Tell us about your requirements..."></textarea>
+        </div>
+        <div class="checkbox">
+          <input type="checkbox" id="visit-consent" required>
+          <label for="visit-consent">I agree to the <a href="privacy-policy.html" target="_blank">Privacy
+              Policy</a></label>
+        </div>
+        <button type="submit" class="submit-btn">Submit Request</button>
+        <button type="button" class="cancel-btn" id="closeVisitPopup2">Cancel</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- about section -->
+  <section class="hero-split" id="about">
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <div class="section-heading left">
+          <div class="section-kicker">Hillview Residency</div>
+          <div class="section-title">2 & 3 BHK Apartments</div>
+        </div>
+        <div>
+          <div class="bhk-23">
+            <div>
+              <div class="section-title-1">2 BHK Apartments</div>
+              <ul class="bhk-list-1">
+                <li>2 BHK Hillview Residency</li><br>
+                <li>Well-planned bedrooms</li><br>
+                <li>Functional Kitchen</li><br>
+                <li>Modern Bathroom</li><br>
+                <li>Intercom</li><br>
+                <li>CCTV</li>
+              </ul>
+            </div>
+            <div class="hero-images">
+              <div class="image">
+                <img src="images/about.png" alt="Building">
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="hero-images">
+              <div class="image">
+                <img src="images/about.png" alt="Building">
+              </div>
+            </div>
+            <div>
+              <div class="section-title-2">3 BHK Apartments</div>
+              <ul class="bhk-list-1">
+                <li>3 BHK Hillview Residency</li><br>
+                <li>Well-planned bedrooms</li><br>
+                <li>Functional Kitchen</li><br>
+                <li>Modern Bathroom</li><br>
+                <li>Intercom</li><br>
+                <li>CCTV</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+
+      </div>
+
+
+
+    </div>
+  </section>
+  <!--  -->
+  <!-- ---------Counter section--------------------------------------------------------------- -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="section-heading left">
+        <div class="section-kicker">MILESTONES</div>
+        <div class="section-title">Trusted by Families</div>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="counter" data-target="500">0+</h2>
+        <span class="stat-label">HAPPY FAMILIES</span>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="counter" data-target="100">0+</h2>
+        <span class="stat-label">PREMIUM APARTMENTS</span>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="counter" data-target="15">0+</h2>
+        <span class="stat-label">LIFESTYLE AMENITIES</span>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="counter" data-target="10">0+</h2>
+        <span class="stat-label">YEARS OF EXCELLENCE</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!------------------------------------------------------------------------------------>
+  <!-- Amenities -->
+  <section class="amenities-section" id="amenities">
+
+    <div class="amenities-content">
+      <div class="section-heading">
+        <div class="section-kicker">LIFESTYLE</div>
+        <div class="section-title">Amenities</div>
+      </div>
+      <p>Swimming pool, gym, clubhouse, party lawn, children’s play area, shopping centre, senior citizen park, jogging
+        track, CCTV, intercom and modern elevators for a comfortable lifestyle.</p>
+    </div>
+
+    <div class="amenities-gallery">
+
+      <div class="amenity-card">
+        <img src="images/swimming.png">
+        <div class="hover-text">Swimming Pool</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/indoor.png">
+        <div class="hover-text">Indoor Games</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/club.png">
+        <div class="hover-text">Club Area</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/gymnasium.png">
+        <div class="hover-text">Gymnasium</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/security.png">
+        <div class="hover-text">Security</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/lobby.png">
+        <div class="hover-text">Lobby</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/indoor1.png">
+        <div class="hover-text">Indoor Sports</div>
+      </div>
+
+      <div class="amenity-card">
+        <img src="images/garden.png">
+        <div class="hover-text">Garden</div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- --------Specification--------------------------------------------------------------------- -->
+  <section class="luxury-features" id="specifications">
+    <!-- Sticky Heading -->
+    <div class="spec-heading">
+      <div class="section-kicker">DETAILS</div>
+      <div class="section-title">Specifications</div>
+    </div>
+
+    <!-- Normal Grid Container (No Scroller) -->
+    <div class="luxury-features-container">
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/construction.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>CONSTRUCTION</h3>
+          <p>Earthquake-resistant RCC structure with anti-termite treatment.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/entrance.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>ENTRANCE LOBBY</h3>
+          <p>Elegant and well-designed entrance lobby creating a welcoming first impression.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/flooring.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>FLOORING</h3>
+          <p>Vitrified tile flooring in living and bedrooms with anti-skid tiles.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/kitchen.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>KITCHEN</h3>
+          <p>Granite kitchen platform with SS sink and exhaust fan provision.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/doors.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>DOORS & WINDOWS</h3>
+          <p>Laminated flush doors with aluminium sliding windows.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/walls.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>WALLS & CEILINGS</h3>
+          <p>Smooth gypsum-finished walls and ceilings with OBD paint.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/lift.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>LIFTS</h3>
+          <p>Modern automatic lifts from reputed brands for smooth transit.</p>
+        </div>
+      </div>
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/cctv.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>SAFETY</h3>
+          <p>Intercom, video door phone, and CCTV security system.</p>
+        </div>
+      </div>
+
+      <!-- <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/bathroom.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>BATHROOMS</h3>
+          <p>Branded sanitary fittings with concealed plumbing provision.</p>
+        </div>
+      </div> -->
+
+      <div class="luxury-feature-item">
+        <div class="luxury-icon-circle">
+          <img src="./images/electrical.png" class="luxury-icon-circle-img">
+        </div>
+        <div class="card-content">
+          <h3>ELECTRICALS</h3>
+          <p>Concealed copper wiring with ELCB/MCB provisions.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ---------------Floor plans------------------------------------------------------------- -->
+  <section class="luxury-apartment-plans" id="plans">
+
+    <div class="luxury-heading">
+      <div class="section-heading">
+        <div class="section-kicker">APARTMENTS</div>
+        <div class="section-title">Floor Plans</div>
+      </div>
+    </div>
+
+    <div class="luxury-plan-wrapper">
+
+      <div class="plan-content">
+
+        <!-- header Menu -->
+        <div class="luxury-plan-menu">
+          <ul>
+            <li class="plan-item active" data-img="images/Plan1.png" data-table="table1" data-desc="desc1">ODD FLOOR
+              PLAN
+            </li>
+            <li class="plan-item" data-img="images/Plan2.png" data-table="table2" data-desc="desc2">EVEN FLOOR PLAN</li>
+            <li class="plan-item" data-img="images/Plan3.png" data-table="table3" data-desc="desc3">7th and 17th FLOOR
+            </li>
+            <li class="plan-item" data-img="images/Plan4.png" data-table="table4" data-desc="desc4">12th FLOOR</li>
+          </ul>
+        </div>
+        <div class="img-detail">
+          <!-- Center Image -->
+          <div class="luxury-plan-image">
+            <img id="planImage" src="images/Plan1.png" alt="Apartment Plan">
+          </div>
+
+          <!-- Right Side -->
+          <div class="luxury-plan-details">
+
+            <!-- Tables -->
+            <div class="plan-table-wrapper">
+
+              <table class="plan-table active" id="table1">
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Apartment Nos.</th>
+                    <th>Carpet</th>
+                    <th>Balcony</th>
+                    <th>Dry Balcony</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>101,301,501,901,1101,1301,1501,1901</td>
+                    <td>118.10</td>
+                    <td>12.18</td>
+                    <td>2.82</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>102,302,502,902,1102,1302,1502,1902</td>
+                    <td>79.64</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>103,303,503,903,1103,1303,1503,1903</td>
+                    <td>80.30</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>104,304,504,904,1104,1304,1504,1904</td>
+                    <td>120.00</td>
+                    <td>12.69</td>
+                    <td>2.82</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <table class="plan-table" id="table2">
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Apartment Nos.</th>
+                    <th>Carpet</th>
+                    <th>Balcony</th>
+                    <th>Dry Balcony</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>201,401,601,801,1001,1401,1601,1801</td>
+                    <td>118.97</td>
+                    <td>19.21</td>
+                    <td>2.82</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>202,402,602,802,1002,1402,1602,1802</td>
+                    <td>79.64</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>203,403,603,803,1003,1403,1603,1803</td>
+                    <td>80.30</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>204,404,604,804,1004,1404,1604,1804</td>
+                    <td>120.86</td>
+                    <td>18.92</td>
+                    <td>2.82</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <table class="plan-table" id="table3">
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Apartment Nos.</th>
+                    <th>Carpet</th>
+                    <th>Balcony</th>
+                    <th>Dry Balcony</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>701,1701</td>
+                    <td>118.10</td>
+                    <td>12.18</td>
+                    <td>2.82</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>702,1702</td>
+                    <td>79.64</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>703,1703</td>
+                    <td>80.30</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>704,1704</td>
+                    <td>101.93</td>
+                    <td>12.69</td>
+                    <td>2.82</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <table class="plan-table" id="table4">
+                <thead>
+                  <tr>
+                    <th>Type</th>
+                    <th>Apartment Nos.</th>
+                    <th>Carpet</th>
+                    <th>Balcony</th>
+                    <th>Dry Balcony</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>3 BHK</td>
+                    <td>1201</td>
+                    <td>118.97</td>
+                    <td>19.21</td>
+                    <td>2.82</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>1202</td>
+                    <td>79.64</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>1203</td>
+                    <td>80.30</td>
+                    <td>6.27</td>
+                    <td>2.49</td>
+                  </tr>
+                  <tr>
+                    <td>2 BHK</td>
+                    <td>1204</td>
+                    <td>102.79</td>
+                    <td>18.92</td>
+                    <td>2.82</td>
+                  </tr>
+                </tbody>
+              </table>
+
+            </div>
+
+            <p class="detail-description active-desc" id="desc1">
+              Odd Floor Plan E-Wing
+            </p>
+
+            <p class="detail-description" id="desc2">
+              Even Floor Plan E-Wing
+            </p>
+
+            <p class="detail-description" id="desc3">
+              Refuge Odd Floor Plan <br>7th and 17th Floor
+            </p>
+
+            <p class="detail-description" id="desc4">
+              Refuge Even Floor Plan <br>12th Floor
+            </p>
+            <div class="plan-btn">
+              <a href="#" class="plan-download-btn" onclick="openForm(); return false;">Price on Request</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+  <!-- ------------------Layout-------------------------------------------------------------- -->
+  <section class="apartments">
+    <div class="apartments-header">
+      <div class="section-heading">
+        <div class="section-kicker">MASTER</div>
+        <div class="section-title">Layout Plan</div>
+      </div>
+    </div>
+    <div class="layout-plan-container">
+      <img src="images/layout.png" alt="Layout Plan">
+    </div>
+    <div>
+      <div class="apartments-container">
+
+        <div class="apartment-card">
+
+          <div class="apartment-image">
+            <img src="images/2bhk.png" alt="West Complex">
+
+            <button class="enquiry-btn" onclick="openForm()">Enquire Now</button>
+          </div>
+
+          <h3>2 BHK</h3>
+          <span>FLATS</span>
+
+        </div>
+
+        <div class="apartment-card">
+
+          <div class="apartment-image">
+            <img src="images/3bhk.png" alt="West Complex">
+
+            <button class="enquiry-btn" onclick="openForm()">Enquire Now</button>
+          </div>
+
+          <h3>3 BHK</h3>
+          <span>FLATS</span>
+
+        </div>
+
+        <!-- POPUP FORM (Upgraded) -->
+        <div class="enquiry-popup" id="enquiryPopup">
+          <div class="enquiry-box popup-box">
+
+            <button class="close-btn" onclick="closeForm()">✕</button>
+
+            <h2>ENQUIRY FORM</h2>
+            <p>Tell us about your interest in our floor plans</p>
+            <form class="popup-form" id="enquiryPopupForm">
+
+              <div class="row">
+                <div class="field">
+                  <label>Unit Interested *</label>
+                  <select name="unit" id="unitSelect" required>
+                    <option value="" disabled selected>Select Unit</option>
+                    <option value="2bhk">2 BHK</option>
+                    <option value="3bhk">3 BHK</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label>Price</label>
+                  <input type="text" name="price" id="unitPriceDisplay" placeholder="—" readonly>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <label>Full Name *</label>
+                  <input type="text" name="name" placeholder="Full Name" required pattern="[A-Za-z\s]+"
+                    title="Please enter a valid name">
+                </div>
+
+                <div class="field">
+                  <label>Mobile Number *</label>
+                  <input type="tel" name="phone" placeholder="Mobile Number" required pattern="[0-9]{10}" minlength="10"
+                    maxlength="10" inputmode="numeric" oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+                    title="Mobile number must be exactly 10 digits">
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="field">
+                  <label>Email Address *</label>
+                  <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Message</label>
+                <textarea name="message" placeholder="Message"></textarea>
+              </div>
+
+              <div class="checkbox">
+                <input type="checkbox" required id="floor-consent">
+                <label for="floor-consent">
+                  I agree to the <a href="privacy-policy.html" target="_blank">Privacy Policy</a>
+                </label>
+              </div>
+
+              <button type="submit" class="submit-btn">SUBMIT</button>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------------------------------- -->
+  <!-- <section class="services">
+    <div class="container">
+
+      <div class="box">
+        <img src="images/residence.png" alt="Residence">
+        <h3>RESIDENCE</h3>
+      </div>
+
+      <div class="box">
+        <img src="images/eco.png" alt="Eco Living">
+        <h3>ECO LIVING</h3>
+      </div>
+
+      <div class="box">
+        <img src="images/quality.png" alt="Quality">
+        <h3>QUALITY</h3>
+      </div>
+
+      <div class="box">
+        <img src="images/info.png" alt="Info Desk">
+        <h3>INFO DESK</h3>
+      </div>
+
+      <div class="box">
+        <img src="images/reception.png" alt="Reception">
+        <h3>RECEPTION</h3>
+      </div>
+
+      <div class="box">
+        <img src="images/help.png" alt="Help 24/7">
+        <h3>HELP 24/7</h3>
+      </div>
+    </div>
+  </section> -->
+  <!-- ---------------------------------------------------------------------------- -->
+  <!-- <section class="blog-section">
+    <div class="container">
+
+      <div class="left-content">
+        <h1>
+          STYLISH <br>
+          NEWS FROM <br>
+          OUR BLOG <br>
+          READ, ENJOY <br>
+          & LEARN
+        </h1>
+
+        <p class="sub-text">
+          AT VERO EOS ET ACCUS <br>
+          AMUSET IUSTO ODIO
+        </p>
+      </div>
+
+      <div class="right-content">
+
+        <div class="blog-card">
+          <div class="image-wrapper">
+            <img src="images/blog1.png" alt="Safe for Kids">
+            <span class="date">4 MAY 2020</span>
+          </div>
+          <h3>SAFE FOR KIDS</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci</p>
+          <div class="arrow">
+            <span class="circle">→</span>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <div class="image-wrapper">
+            <img src="images/blog2.png" alt="Bedroom Ideas">
+            <span class="date">27 APR 2020</span>
+          </div>
+          <h3>BEDROOM IDEAS</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor inci</p>
+          <div class="arrow">
+            <span class="circle">→</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <section class="connectivity">
+
+    <div class="connectivity-heading">
+      <div class="section-heading">
+        <div class="section-kicker">LOCATION</div>
+        <div class="section-title">Connectivity</div>
+      </div>
+    </div>
+
+    <div class="connectivity-container">
+
+      <!-- LEFT CARD -->
+      <div class="distance-card">
+
+        <h2>Distance from Key Locations</h2>
+
+        <ul>
+
+          <li>
+            <span>📍 Kothrud Hospital</span>
+            <b>10 min</b>
+          </li>
+
+          <li>
+            <span>📍 Vanaz Metro Station</span>
+            <b>11 min</b>
+          </li>
+
+          <li>
+            <span>📍 Chandani Chowk</span>
+            <b>12 min</b>
+          </li>
+
+          <li>
+            <span>📍 City Pride Kothrud</span>
+            <b>15 min</b>
+          </li>
+
+          <li>
+            <span>📍 Sahyadri Hospital</span>
+            <b>11 min</b>
+          </li>
+
+          <li>
+            <span>📍 Pune Railway Station</span>
+            <b>35 min</b>
+          </li>
+
+          <li>
+            <span>📍 Pune International Airport</span>
+            <b>55 min</b>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- RIGHT CARD -->
+
+      <div class="map-card">
+
+        <h2>Location Map</h2>
+
+        <img src="images/map.png" alt="location map">
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- --------------------------------------------------------------------- -->
+  <!-- <section class="ts-testimonial-wrapper">
+
+    <div class="ts-slider">
+      <div class="ts-slide" id="ts-slide1">
+        <div class="quote-icon">❝</div>
+        <h2 class="ts-title">TESTIMONIALS</h2>
+
+        <p class="ts-text">
+          “At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+          voluptatum deleniti atque corrupti quos dolores et quas molestias
+          excepturi sint occaecati cupiditate non provident similique sunt in culpa.”
+        </p>
+
+        <div class="ts-client">
+          <img src="./images/client1.png" alt="">
+          <h4>DARRELL BERGES</h4>
+          <span>OWNER</span>
+        </div>
+
+        <div class="ts-nav">
+          <a href="#ts-slide1">&#8592;</a>
+
+          <a href="#ts-slide2">&#8594;</a>
+        </div>
+      </div>
+
+      <div class="ts-slide" id="ts-slide2">
+        <div class="quote-icon">❝</div>
+        <h2 class="ts-title">TESTIMONIALS</h2>
+
+        <p class="ts-text">
+          “At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+          voluptatum deleniti atque corrupti quos dolores et quas molestias
+          excepturi sint occaecati cupiditate non provident similique sunt in culpa.”
+        </p>
+
+        <div class="ts-client">
+          <img src="./images/client2.png" alt="">
+          <h4>MARLON SUTTON</h4>
+          <span>ARCHITECT</span>
+        </div>
+
+        <div class="ts-nav">
+          <a href="#ts-slide1">&#8592;</a>
+
+          <a href="#ts-slide2">&#8594;</a>
+        </div>
+      </div>
+    </div>
+  </section> -->
+  <section class="schedule">
+
+    <div class="schedule-content">
+
+      <div class="section-heading">
+        <div class="section-kicker">BOOK</div>
+        <div class="section-title">Schedule a Visit</div>
+      </div>
+
+      <p>
+        Experience the elegance and comfort of our luxury residences.
+        Book a personal visit and explore the beautiful spaces,
+        premium amenities, and serene surroundings designed for modern living.
+      </p>
+
+      <a href="#" class="schedule-btn" id="openVisitPopup-section">CONTACT NOW</a>
+
+    </div>
+
+  </section>
+  <!-- -------------------------------------------------------------------------- -->
+  <section class="visit-section" id="contact">
+
+    <div class="visit-container">
+
+      <!-- Left Content -->
+      <div class="visit-info">
+        <div class="section-heading left">
+          <div class="section-kicker">CONTACT</div>
+          <div class="section-title">Get in touch with us</div>
+        </div>
+        <div class="visit-link">
+          <p>
+            <a href="mailto:jitendranewadkar10@gmail.com" class="visit-link">Email Us: jitendranewadkar10@gmail.com</a><br>
+          </p>
+          <br>
+          <p>
+            <a href="tel:+919767628485" class="visit-link">Call Us: +91 9767628485</a><br>
+          </p>
+          <br>
+          <p>
+            <a href="https://maps.app.goo.gl/tFFMZ3Hj97j2GzsaA" target="_blank" class="visit-link">Visit Us: Site : Lane
+              No. 11, near Mahatma Society, Pramathesh Housing Society, Jijai Nagar, Kothrud, Pune, Maharashtra
+              411038</a><br>
+        </div>
+      </div>
+
+      <!-- Right Form -->
+      <!-- <section class="form-section"> -->
+
+
+      <div class="form-container">
+
+        <form id="contactForm">
+
+          <div class="form-row">
+
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required
+                minlength="3">
+              <span class="error" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phoneNumber">Phone Number *</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter 10-digit mobile number" required
+                pattern="[0-9]{10}" maxlength="10">
+              <span class="error" id="phoneError"></span>
+            </div>
+
+          </div>
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="emailAddr">Email Address *</label>
+              <input type="email" id="emailAddr" name="email" placeholder="Enter your email address" required>
+              <span class="error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="unitType">Unit Range *</label>
+              <select id="unitType" name="unit" required>
+                <option value="" disabled selected>Select Unit</option>
+                <option value="2bhk">2 BHK</option>
+                <option value="3bhk">3 BHK</option>
+              </select>
+              <span class="error" id="unitError"></span>
+            </div>
+          </div>
+
+
+          <div class="form-group full">
+            <label for="messageText">Message (Optional)</label>
+            <textarea id="messageText" name="message"
+              placeholder="Any specific requirements or questions..."></textarea>
+            <span class="error" id="messageError"></span>
+          </div>
+
+
+          <div class="consent">
+            <input type="checkbox" id="footer-consent" name="consent">
+            <label for="footer-consent">I agree to the <a href="privacy-policy.html" target="_blank">Privacy
+                Policy</a></label>
+          </div>
+          <span class="error" id="consentError" style="margin-top: -10px; margin-bottom: 10px;"></span>
+
+
+          <div class="form-bottom">
+
+            <button type="submit">Get Details Now</button>
+
+            <p>⏱ We will contact you shortly</p>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+    </div>
+
+  </section>
+
+  <!-- <section class="partners-section">
+
+    <div class="partners-container">
+
+      <div class="partners-logos">
+        <img src="./images/1.png" alt="">
+        <img src="./images/2.png" alt="">
+        <img src="./images/3.png" alt="">
+        <img src="./images/4.png" alt="">
+        <img src="./images/5.png" alt="">
+        <img src="./images/6.png" alt="">
+        <img src="./images/7.png" alt="">
+
+
+        
+        <img src="./images/1.png" alt="">
+        <img src="./images/2.png" alt="">
+        <img src="./images/3.png" alt="">
+        <img src="./images/4.png" alt="">
+        <img src="./images/5.png" alt="">
+        <img src="./images/6.png" alt="">
+        <img src="./images/7.png" alt="">
+      </div>
+
+      <p class="partners-text">
+        LOREM IPSUM DOLOR SIT AMET, CONSECTETUR <br>
+        ADIPISCING ELIT SED DO EIUSMOD
+      </p>
+
+    </div>
+  </section> -->
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <p class="disclaimer">
+        Disclaimer : This brochure, together with floor plans, is purely conceptual in nature and not a legal offering.
+        All images and furniture shown are for guidance and illustrative purpose only. No furniture is to be supplied to
+        the purchaser by the company.
+        The company reserves the right, in its sole discretion, to add / delete or modify any details / specifications/
+        layout/ floor plan/ elevation/ amenities / facilities in its endeavour to make improvements as and when
+        required.
+      </p>
+
+      <p class="rera">
+        The project has been registered via MahaRERA number:<br>
+        <strong>P52100049545</strong>
+      </p>
+
+      <div class="footer-bottom">
+        Copyright © 2026 Hillview Residency. All Rights Reserved.
+      </div>
+
+    </div>
+
+  </footer>
+  <script>
+    window.addEventListener("scroll", function () {
+      const header = document.querySelector(".header");
+
+      if (window.scrollY > 50) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+  <!-- -------------------------------------------------------------------------- -->
+  <script>
+    const counters = document.querySelectorAll('.counter');
+    const speed = 100; // lower = faster
+
+    const startCounter = (counter) => {
+      const target = +counter.getAttribute('data-target');
+      let count = 0;
+      const increment = target / speed;
+
+      const updateCount = () => {
+        count += increment;
+
+        if (count < target) {
+          counter.innerText = Math.ceil(count) + "+";
+          requestAnimationFrame(updateCount);
+        } else {
+          counter.innerText = target + "+";
+        }
+      };
+
+      updateCount();
+    };
+
+    // Trigger when section is visible
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          counters.forEach(counter => startCounter(counter));
+          observer.disconnect(); // run only once
+        }
+      });
+    }, { threshold: 0.5 });
+
+    observer.observe(document.querySelector('.stats-section'));
+  </script>
+  <!-- ------------------------------------------------------------------------------ -->
+
+  <!-- <script>
+    const slider = document.querySelector(".ts-slider");
+    const slides = document.querySelectorAll(".ts-slide");
+
+    let index = 0;
+    let direction = 1; 
+    const totalSlides = slides.length;
+    const intervalTime = 5000; 
+
+    function autoSlide() {
+
+      index += direction;
+
+      if (index === totalSlides - 1) {
+        direction = -1;
+      }
+
+      if (index === 0) {
+        direction = 1;
+      }
+
+      slider.scrollTo({
+        left: slides[index].offsetLeft,
+        behavior: "smooth"
+      });
+    }
+
+    setInterval(autoSlide, intervalTime);
+  </script> -->
+
+  <script>
+
+    const menuItems = document.querySelectorAll(".plan-item");
+    const planImage = document.getElementById("planImage");
+    const tables = document.querySelectorAll(".plan-table");
+    const descriptions = document.querySelectorAll(".detail-description");
+
+    const toggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".menu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("active");
+    });
+
+    let currentIndex = 0;
+    let autoScrollTimer;
+
+    function activatePlan(index) {
+      menuItems.forEach(i => i.classList.remove("active"));
+      menuItems[index].classList.add("active");
+
+      planImage.src = menuItems[index].getAttribute("data-img");
+
+      const tableID = menuItems[index].getAttribute("data-table");
+      tables.forEach(t => t.classList.remove("active"));
+      document.getElementById(tableID).classList.add("active");
+
+      const descID = menuItems[index].getAttribute("data-desc");
+      descriptions.forEach(d => d.classList.remove("active-desc"));
+      document.getElementById(descID).classList.add("active-desc");
+
+      currentIndex = index;
+    }
+
+    function startAutoScroll() {
+      autoScrollTimer = setInterval(() => {
+        currentIndex = (currentIndex + 1) % menuItems.length;
+        activatePlan(currentIndex);
+      }, 3000);
+    }
+
+    menuItems.forEach((item, index) => {
+      item.addEventListener("click", function () {
+        clearInterval(autoScrollTimer);
+        activatePlan(index);
+        startAutoScroll();
+      });
+    });
+
+    // Start auto-scroll on load
+    startAutoScroll();
+
+  </script>
+
+  <script>
+
+    function openForm() {
+      document.getElementById("enquiryPopup").style.display = "flex";
+    }
+
+    function closeForm() {
+      document.getElementById("enquiryPopup").style.display = "none";
+    }
+
+    // Update price when unit is selected (enquiry popup form)
+    var unitSelect = document.getElementById("unitSelect");
+    var unitPriceDisplay = document.getElementById("unitPriceDisplay");
+    if (unitSelect && unitPriceDisplay) {
+      unitSelect.addEventListener("change", function () {
+        var prices = { "2bhk": "1.45 Cr", "3bhk": "2.45 Cr" };
+        unitPriceDisplay.value = prices[this.value] || "";
+      });
+    }
+
+  </script>
+  <!-- contact form -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.getElementById("contactForm");
+      if (!form) return;
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        let isValid = true;
+        const errorIds = ["nameError", "phoneError", "emailError", "unitError", "consentError"];
+        errorIds.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = "";
+        });
+
+        const fullName = document.getElementById("fullName").value.trim();
+        if (fullName === "") {
+          document.getElementById("nameError").textContent = "Full name is required.";
+          isValid = false;
+        } else if (fullName.length < 3) {
+          document.getElementById("nameError").textContent = "Name must be at least 3 characters.";
+          isValid = false;
+        }
+
+        const phoneNumber = document.getElementById("phoneNumber").value.trim();
+        const phoneRegex = /^[0-9]{10}$/;
+        if (phoneNumber === "") {
+          document.getElementById("phoneError").textContent = "Phone number is required.";
+          isValid = false;
+        } else if (!phoneRegex.test(phoneNumber)) {
+          document.getElementById("phoneError").textContent = "Enter a valid 10-digit phone number.";
+          isValid = false;
+        }
+
+        const emailAddr = document.getElementById("emailAddr").value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (emailAddr === "") {
+          document.getElementById("emailError").textContent = "Email address is required.";
+          isValid = false;
+        } else if (!emailRegex.test(emailAddr)) {
+          document.getElementById("emailError").textContent = "Enter a valid email address.";
+          isValid = false;
+        }
+
+        const unitType = document.getElementById("unitType").value;
+        if (unitType === "") {
+          document.getElementById("unitError").textContent = "Please select a unit.";
+          isValid = false;
+        }
+
+        const consent = document.getElementById("footer-consent").checked;
+        if (!consent) {
+          document.getElementById("consentError").textContent = "You must agree to the terms.";
+          isValid = false;
+        }
+
+        if (!isValid) return;
+
+        if (typeof emailjs === "undefined") {
+          alert("Email service is not available. Please try again later or call us at +91 7353530336.");
+          return;
+        }
+
+        const submitBtn = form.querySelector("button[type='submit']");
+        const originalText = submitBtn ? submitBtn.textContent : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending...";
+        }
+
+        const templateParams = {
+          from_name: fullName,
+          from_email: emailAddr,
+          name: fullName,
+          email: emailAddr,
+          phone: phoneNumber,
+          unit: unitType,
+          message: (document.getElementById("messageText").value.trim() || "(No message)")
+        };
+
+        emailjs.init("DHxf24epIGygPcQ5c");
+        emailjs.send("service_inuejwz", "template_osgoegx", templateParams)
+          .then(function () {
+            alert("Thank you! Your inquiry has been submitted successfully.");
+            form.reset();
+          })
+          .catch(function (err) {
+            alert("Something went wrong. Please try again or call us at +91 7353530336.");
+            console.error("EmailJS error:", err);
+          })
+          .finally(function () {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalText;
+            }
+          });
+      });
+    });
+  </script>
+  <!-- contact form -->
+  <!-- i am interested -->
+  <script>
+    const scrollBtn = document.querySelector(".scroll-top");
+
+    window.addEventListener("scroll", function () {
+
+      if (window.scrollY > window.innerHeight) {
+        scrollBtn.classList.add("show");
+      }
+      else {
+        scrollBtn.classList.remove("show");
+      }
+
+    });
+  </script>
+  <!-- i am interested -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+    // --- Enquire Now Popup ---
+    const popupBg = document.getElementById("popup-bg");
+    const enqBtn1 = document.getElementById("openPopup");
+    const enqBtn2 = document.getElementById("openPopup-1");
+
+    if (enqBtn1) {
+      enqBtn1.onclick = function () {
+        popupBg.style.display = "flex";
+      }
+    }
+    if (enqBtn2) {
+      enqBtn2.onclick = function (event) {
+        event.preventDefault();
+        popupBg.style.display = "flex";
+      }
+    }
+    const closeBtn1 = document.getElementById("closePopup");
+    const closeBtn2 = document.getElementById("closePopup2");
+    if (closeBtn1) closeBtn1.onclick = () => popupBg.style.display = "none";
+    if (closeBtn2) closeBtn2.onclick = () => popupBg.style.display = "none";
+
+    // --- Book a Visit Popup ---
+    const visitPopupBg = document.getElementById("visit-popup-bg");
+    const openVisitBtn = document.getElementById("openVisitPopup-section");
+    const openVisitBtnFloating = document.getElementById("openVisitPopup");
+
+    if (openVisitBtn) {
+      openVisitBtn.onclick = function (event) {
+        event.preventDefault();
+        visitPopupBg.style.display = "flex";
+      }
+    }
+    if (openVisitBtnFloating) {
+      openVisitBtnFloating.onclick = function (event) {
+        event.preventDefault();
+        visitPopupBg.style.display = "flex";
+      }
+    }
+    const closeVisit1 = document.getElementById("closeVisitPopup");
+    const closeVisit2 = document.getElementById("closeVisitPopup2");
+    if (closeVisit1) closeVisit1.onclick = () => visitPopupBg.style.display = "none";
+    if (closeVisit2) closeVisit2.onclick = () => visitPopupBg.style.display = "none";
+
+    // Form Validations
+    function validateForm(formId, nameId, phoneId, consentId) {
+      const form = document.getElementById(formId);
+      form.addEventListener('submit', (e) => {
+        const name = document.getElementById(nameId).value.trim();
+        const phone = document.getElementById(phoneId).value.trim();
+        const consent = document.getElementById(consentId).checked;
+        const phoneRegex = /^[0-9]{10}$/;
+
+        if (name.length < 2) {
+          alert("Please enter a valid name.");
+          e.preventDefault();
+          return;
+        }
+        if (!phoneRegex.test(phone)) {
+          alert("Please enter a valid 10-digit mobile number.");
+          e.preventDefault();
+          return;
+        }
+        if (!consent) {
+          alert("You must agree to the Privacy Policy.");
+          e.preventDefault();
+          return;
+        }
+        console.log(formId + " submitted successfully!");
+      });
+    }
+
+    // --- Phone Digit Restriction ---
+    const phoneInput = document.getElementById("phoneNumber");
+    if (phoneInput) {
+      phoneInput.oninput = function () {
+        this.value = this.value.replace(/[^0-9]/g, '');
+      };
+    }
+
+    // EmailJS for enquiry popup form (I am Interested - popup-bg)
+    (function () {
+      const form = document.getElementById("popup-form-enquiry");
+      if (!form) return;
+      if (typeof emailjs === "undefined") {
+        console.error("EmailJS not loaded");
+        return;
+      }
+      emailjs.init("DHxf24epIGygPcQ5c");
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const consent = document.getElementById("consent-enquiry").checked;
+        const phoneRegex = /^[0-9]{10}$/;
+
+        if (name.length < 2) {
+          alert("Please enter a valid name.");
+          return;
+        }
+        if (!phoneRegex.test(phone)) {
+          alert("Please enter a valid 10-digit mobile number.");
+          return;
+        }
+        if (!consent) {
+          alert("You must agree to the Privacy Policy.");
+          return;
+        }
+
+        const submitBtn = form.querySelector(".submit-btn");
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+
+        const templateParams = {
+          from_name: name,
+          from_email: document.getElementById("email").value.trim(),
+          name: name,
+          email: document.getElementById("email").value.trim(),
+          phone: phone,
+          unit: form.querySelector("select[name='unit']").value,
+          message: document.getElementById("message").value.trim() || "(No message)"
+        };
+
+        emailjs.send("service_inuejwz", "template_osgoegx", templateParams)
+          .then(function () {
+            alert("Thank you! Your enquiry has been submitted successfully.");
+            form.reset();
+            if (popupBg) popupBg.style.display = "none";
+          })
+          .catch(function (err) {
+            alert("Something went wrong. Please try again or call us at +91 7353530336.");
+            console.error("EmailJS error:", err);
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          });
+      });
+    })();
+
+    // EmailJS for floor plan enquiry popup form (enquiryPopupForm)
+    (function () {
+      const form = document.getElementById("enquiryPopupForm");
+      if (!form) return;
+      if (typeof emailjs === "undefined") {
+        console.error("EmailJS not loaded");
+        return;
+      }
+      emailjs.init("DHxf24epIGygPcQ5c");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+
+        const name = form.querySelector("input[name='name']").value.trim();
+        const phone = form.querySelector("input[name='phone']").value.trim();
+        const consent = document.getElementById("floor-consent").checked;
+        const phoneRegex = /^[0-9]{10}$/;
+
+        if (name.length < 2) {
+          alert("Please enter a valid name.");
+          return;
+        }
+        if (!phoneRegex.test(phone)) {
+          alert("Please enter a valid 10-digit mobile number.");
+          return;
+        }
+        if (!consent) {
+          alert("You must agree to the Privacy Policy.");
+          return;
+        }
+
+        const submitBtn = form.querySelector(".submit-btn");
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+
+        const priceDisplay = document.getElementById("unitPriceDisplay");
+
+        emailjs.sendForm("service_inuejwz", "template_osgoegx", form)
+          .then(function () {
+            alert("Thank you! Your enquiry has been submitted successfully.");
+            form.reset();
+            priceDisplay.value = "";
+            document.getElementById("enquiryPopup").style.display = "none";
+          })
+          .catch(function (err) {
+            alert("Something went wrong. Please try again or call us at +91 7353530336.");
+            console.error("EmailJS error:", err);
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          });
+      });
+    })();
+
+    // EmailJS for Book a Visit popup form
+    (function () {
+      const form = document.getElementById("visit-form");
+      if (!form) return;
+      if (typeof emailjs === "undefined") {
+        console.error("EmailJS not loaded");
+        return;
+      }
+      emailjs.init("DHxf24epIGygPcQ5c");
+
+      // Phone digit restriction for visit form
+      const visitPhoneInput = document.getElementById("visit-phone");
+      if (visitPhoneInput) {
+        visitPhoneInput.oninput = function () {
+          this.value = this.value.replace(/[^0-9]/g, "");
+        };
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        const name = document.getElementById("visit-name").value.trim();
+        const phone = document.getElementById("visit-phone").value.trim();
+        const consent = document.getElementById("visit-consent").checked;
+        const phoneRegex = /^[0-9]{10}$/;
+
+        if (name.length < 2) {
+          alert("Please enter a valid name.");
+          return;
+        }
+        if (!phoneRegex.test(phone)) {
+          alert("Please enter a valid 10-digit mobile number.");
+          return;
+        }
+        if (!consent) {
+          alert("You must agree to the Terms & Conditions and Privacy Policy.");
+          return;
+        }
+
+        const submitBtn = form.querySelector(".submit-btn");
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+
+        const templateParams = {
+          from_name: name,
+          from_email: (document.getElementById("visit-email").value.trim() || "(Not provided)"),
+          name: name,
+          email: (document.getElementById("visit-email").value.trim() || "(Not provided)"),
+          phone: phone,
+          unit: document.getElementById("visit-unit").value,
+          message: (document.getElementById("visit-message").value.trim() || "(No message)")
+        };
+
+        emailjs.send("service_inuejwz", "template_osgoegx", templateParams)
+          .then(function () {
+            alert("Thank you! Your visit request has been submitted successfully.");
+            form.reset();
+            if (visitPopupBg) visitPopupBg.style.display = "none";
+          })
+          .catch(function (err) {
+            alert("Something went wrong. Please try again or call us at +91 7353530336.");
+            console.error("EmailJS error:", err);
+          })
+          .finally(function () {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+          });
+      });
+    })();
+
+    }); // end DOMContentLoaded
+  </script>
+  <!-- i am interested -->
+  <!-- hero form -->
+  <!-- <script>
+    document.getElementById("heroForm").addEventListener("submit", function (e) {
+
+      const phone = document.querySelector("input[name='phone']").value;
+      const email = document.querySelector("input[name='email']").value;
+
+      const phonePattern = /^[0-9]{10}$/;
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      if (!phonePattern.test(phone)) {
+        alert("Mobile number must be exactly 10 digits.");
+        e.preventDefault();
+      }
+
+      if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        e.preventDefault();
+      }
+
+    });
+  </script> -->
+  <!-- hero form -->
+
+  <script src="js/slider.js"></script>
+</body>
+
+</html>
